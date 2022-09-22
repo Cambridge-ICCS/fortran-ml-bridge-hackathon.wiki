@@ -1,3 +1,8 @@
+# Ideal experience
+1. Fortran
+2. Some Python
+3. Little or no TensorFlow
+
 # Goals
 We want to finish the `process_model` script so that integrating TensorFlow ML models into Fortran is simple(r). To achieve this *I* think we need to do the some or all of the following:
 1. Write a test for process_model. Interestingly this will require us to solve many of the problems, since the correct output will be the Fortran we need to generate!

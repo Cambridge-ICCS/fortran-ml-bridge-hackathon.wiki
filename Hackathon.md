@@ -15,7 +15,8 @@ We want to finish the `process_model` script so that integrating TensorFlow ML m
 
 ## `process_model` tool development
 
-1. Clone [this repository](https://github.com/Cambridge-ICCS/fortran-ml-bridge-hackathon).
+1. Fork [this repository](https://github.com/Cambridge-ICCS/fortran-ml-bridge-hackathon) into your Github account.
+1. Clone it locally, checking out the `tensorflow` branch. `git clone -b tensorflow <your-repo-url>`
 1. Create a python3 environment (virtualenv, conda) and activate it.
 1. Change to `fortran-ml-bridge-hackathon/fortran-tf-lib/tools` and run `pip install -e process_model`. This will install the tool as an editable package and bring in its dependencies.
 
